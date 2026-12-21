@@ -1,10 +1,10 @@
 # mpos-printer-receipt
 
-![version](https://img.shields.io/badge/version-1.1.0-blue)
+![version](https://img.shields.io/badge/version-1.2.0-blue)
 
 MPOS Printer Implementation using Java Point of Sales Using escpos-coffee Library
 
-## Features (v1.1.0)
+## Features (v1.2.0)
 - Swing GUI for cross-platform use
 - Start/Stop WebSocket server from GUI
 - Real-time log display in GUI (monospace, auto-scroll)
@@ -69,7 +69,7 @@ You can create a simple script to run the application JAR on your platform:
 Create a file named `run-printer.sh`:
 ```bash
 #!/bin/bash
-java -jar printer-1.1.0-jar-with-dependencies.jar
+java -jar printer-1.2.0-jar-with-dependencies.jar
 ```
 Make it executable:
 ```sh
@@ -84,7 +84,7 @@ Run it:
 Create a file named `run-printer.bat`:
 ```bat
 @echo off
-java -jar printer-1.1.0-jar-with-dependencies.jar
+java -jar printer-1.2.0-jar-with-dependencies.jar
 pause
 ```
 Double-click the batch file to run the application.
